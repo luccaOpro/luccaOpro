@@ -1,26 +1,29 @@
-# Hola, soy Lucca
+# Lucca · Desarrollo de software
 
-Desarrollo aplicaciones Android y web a medida, de punta a punta: diseño, desarrollo, base de
-datos y publicación. Trabajo sobre todo con React, TypeScript, Capacitor, Astro y Supabase.
+Diseño y desarrollo aplicaciones Android y web a medida. Trabajo con equipos de campo, comercios y empresas, desde el primer prototipo hasta la publicación y el mantenimiento.
 
-## Proyectos
+## Proyectos destacados
 
-### [Tormenta de Facha](https://github.com/luccaOpro/app-pesca) · Android
-App para pescadores del Río de la Plata: marea, viento, luna y un puntaje de pique en una sola
-pantalla, mapas náuticos que funcionan sin señal y registro de salidas por GPS.
-`React` `Capacitor` `Leaflet` `Open-Meteo`
+### [ComsI](https://luccaopro.github.io/comsi-estaciones/) · Estaciones de detección de incendios
 
-### [Vocational Lab](https://vlab.com.ar) · Web
-Sitio y aula virtual para un programa de orientación vocacional: inscripción online con
-consentimiento informado, cursos, entregas, correcciones y panel de administración con roles.
-`Astro` `Supabase` `Postgres RLS` `Cloudflare Pages`
+El administrador registra una estación y genera un código QR. En el lugar, el técnico identifica el equipo, ajusta la configuración y consulta el historial de pruebas.
 
-### Cobranzas · Android (código privado)
-App de gestión para una consultora: facturación, cobranzas, gastos y alquileres, con lectura
-de comprobantes en el teléfono, widgets de Android y actualización automática.
-`React` `Capacitor` `Supabase` `Java`
+[Probar la demo interactiva](https://luccaopro.github.io/comsi-estaciones/) · [Ver el recorrido](https://github.com/luccaOpro/comsi-estaciones#recorrido)
 
-## Herramientas
+### Cobranzas Plus · Gestión administrativa
 
-TypeScript · React · Astro · Capacitor · Android (Java) · Supabase · PostgreSQL · Tailwind CSS ·
-Vite · Vitest · GitHub Actions · Cloudflare
+Aplicación Android para una consultora. Reúne facturación, cobranzas, gastos y alquileres. Permite leer comprobantes desde el teléfono y consultar información desde widgets.
+
+### [Vocational Lab](https://vlab.com.ar) · Educación
+
+Sitio y aula virtual para un programa de orientación vocacional. Incluye inscripción con consentimiento informado, cursos, entregas, correcciones y permisos por rol.
+
+### Aro · Finanzas personales
+
+Aplicación Android para registrar gastos y seguir el costo de suscripciones.
+
+## Tecnologías
+
+- **Android** — Kotlin, Jetpack Compose, Java y Capacitor
+- **Web** — TypeScript, React y Astro
+- **Datos y despliegue** — PostgreSQL, Supabase, Cloudflare y GitHub Actions
